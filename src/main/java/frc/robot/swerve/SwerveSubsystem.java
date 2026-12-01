@@ -91,9 +91,9 @@ public class SwerveSubsystem {
     private boolean atGoal = false;
     private boolean timerHasBeenEnabled = false;
 
-    private String[] limelightNames = { "limelight" }; // add limelight code
+    // private String[] limelightNames = { "limelight" }; // add limelight code // ima add this vision file if yall dont mind
 
-    private HashMap<String, Double> lastAddedVisionTimestampMap = new HashMap<String, Double>();
+    // private HashMap<String, Double> lastAddedVisionTimestampMap = new HashMap<String, Double>();
 
     public SwerveSubsystem(XboxController driverXboxController) {
 
