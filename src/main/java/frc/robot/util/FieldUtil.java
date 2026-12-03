@@ -7,7 +7,8 @@ import edu.wpi.first.math.geometry.Translation2d;
 public class FieldUtil {
 
   public static Pose2d getExamplePose() {
-    return FmsUtil.isRedAlliance() ? new Pose2d(7.0, 3.0, Rotation2d.kCCW_90deg) : new Pose2d(7, 0, Rotation2d.kCCW_90deg);
+    return FmsUtil.isRedAlliance() ? new Pose2d(7.0, 3.0, Rotation2d.kCCW_90deg)
+        : new Pose2d(7, 0, Rotation2d.kCCW_90deg);
   }
 
   public static double angleBetweenRotation2ds(Rotation2d a, Rotation2d b) {
@@ -37,7 +38,5 @@ public class FieldUtil {
         && (robotPose2D.getY() > -4.0)
         && (robotPose2D.getY() < 4.0));
   }
-
-
 
 }
